@@ -11,9 +11,9 @@
     "test:ci": "node scripts/ci-test.mjs"
   },
   "dependencies": {
-    "@deck.gl/core": "^9.4.1",
-    "@deck.gl/extensions": "^9.4.1",
-    "@deck.gl/layers": "^9.4.1",
+    "@deck.gl/core": "^9.4.2",
+    "@deck.gl/extensions": "^9.4.2",
+    "@deck.gl/layers": "^9.4.2",
     "apache-arrow": "^18.0.0"
   },
   "devDependencies": {
